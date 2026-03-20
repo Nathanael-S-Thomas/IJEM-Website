@@ -1,0 +1,13 @@
+This is where your IJEM logo goes!
+
+Replace this file with your actual logo:
+- Filename: ijem-logo.png
+- Format: PNG with transparent background
+- Size: 200x200 pixels or larger
+- Location: public/images/logo/
+
+Your logo will appear in:
+1. Top-left navbar (all pages)
+2. Footer (bottom-left, all pages)
+
+Current setup includes automatic fallback to "IJEM" text if logo not found.
