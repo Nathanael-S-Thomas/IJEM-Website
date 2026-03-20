@@ -122,7 +122,7 @@ const VBS = () => {
     <div>
       {/* Hero Section */}
       <Hero
-        title="VBS Program 2025"
+        title="VBS Program 2026"
         subtitle="Vacation Bible School reaching 15 states in India + Nepal"
         buttons={heroButtons}
       />
@@ -146,7 +146,7 @@ const VBS = () => {
               providing them with a foundation of faith and moral values.
             </p>
             <p className="text-gray-700 leading-relaxed mb-6">
-              In 2025, we're expanding our reach to cover 15 states across India plus Nepal, 
+              In 2026, we're expanding our reach to cover 15 states across India plus Nepal, 
               touching the lives of over 10,000 children with the message of hope and love.
             </p>
             
@@ -366,7 +366,7 @@ const VBS = () => {
                       name="dates"
                       value={formData.dates}
                       onChange={handleInputChange}
-                      placeholder="e.g., Summer 2025"
+                      placeholder="e.g., Summer 2026"
                       className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-ijem-gold"
                     />
                   </div>

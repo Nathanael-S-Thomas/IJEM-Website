@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import Hero from '../components/Hero';
 import Section, { SectionHeader } from '../components/Section';
 import Card, { CardHeader, CardBody } from '../components/Card';
 import Slideshow from '../components/Slideshow';
@@ -62,8 +61,8 @@ const Home = () => {
       cost: '₹3 Lakhs'
     },
     {
-      title: 'VBS Program 2025',
-      date: 'Summer 2025',
+      title: 'VBS Program 2026',
+      date: 'Summer 2026',
       location: '15 States + Nepal',
       description: 'Vacation Bible School reaching thousands of children.',
       cost: 'Support Needed'
@@ -95,35 +94,60 @@ const Home = () => {
 
   return (
     <div>
-      {/* Hero Section */}
-      <Hero
-        title="In Jesus Ever Ministries"
-        subtitle="Raising a fruitful generation"
-        buttons={heroButtons}
-      />
-
-      {/* Ministry Highlights Slideshow */}
-      <Section>
-        <SectionHeader
-          title="Ministry Highlights"
-          subtitle="Glimpses of God's work through In Jesus Ever Ministries"
-        />
-        
-        <Slideshow 
-          images={slideshowImages}
-          interval={5000}
-          showControls={true}
-          showIndicators={true}
-          autoPlay={true}
-          className="max-w-4xl mx-auto"
-        />
-        
-        <div className="text-center mt-8">
-          <Link to="/gallery" className="btn-secondary">
-            View Full Gallery
-          </Link>
+      {/* Hero Section with Slideshow Background */}
+      <div className="relative min-h-screen flex items-center justify-center text-white">
+        {/* Slideshow as Background */}
+        <div className="absolute inset-0 z-0">
+          <Slideshow 
+            images={slideshowImages}
+            interval={5000}
+            showControls={false}
+            showIndicators={false}
+            autoPlay={true}
+            fullScreen={true}
+            className="w-full h-full"
+          />
         </div>
-      </Section>
+        
+        {/* Dark Overlay for text readability */}
+        <div className="absolute inset-0 bg-black/50 z-10"></div>
+        
+        {/* Hero Content */}
+        <div className="relative z-20 text-center px-4 max-w-4xl mx-auto">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold mb-6 fade-in text-shadow">
+            In Jesus Ever Ministries
+          </h1>
+          
+          <p className="text-xl md:text-2xl lg:text-3xl mb-8 text-ijem-gold font-semibold fade-in" style={{ animationDelay: '0.3s' }}>
+            Raising a fruitful generation
+          </p>
+          
+          <div className="flex flex-col sm:flex-row gap-4 justify-center fade-in" style={{ animationDelay: '0.6s' }}>
+            {heroButtons.map((button, index) => (
+              <Link
+                key={index}
+                to={button.to}
+                className={`
+                  ${button.primary ? 'btn-primary' : 'btn-secondary'}
+                  ${button.className || ''}
+                `}
+              >
+                {button.text}
+              </Link>
+            ))}
+            <Link to="/gallery" className="btn-secondary">
+              View Gallery
+            </Link>
+          </div>
+        </div>
+        
+        {/* Scroll indicator */}
+        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-slow z-20">
+          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+          </svg>
+        </div>
+      </div>
 
       {/* About Preview Section */}
       <Section bg="bg-ijem-light">

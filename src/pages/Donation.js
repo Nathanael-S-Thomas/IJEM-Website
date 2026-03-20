@@ -57,7 +57,7 @@ const Donation = () => {
       title: 'VBS Programs',
       description: 'Support Vacation Bible School programs reaching thousands of children.',
       icon: '🧒',
-      currentNeed: '₹10 Lakhs for 2025',
+      currentNeed: '₹10 Lakhs for 2026',
       impact: '10,000+ children reached'
     },
     {

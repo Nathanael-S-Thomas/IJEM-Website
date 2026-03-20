@@ -325,7 +325,7 @@ const VisionIndia = () => {
 
         <div className="mt-8 text-center">
           <p className="text-gray-600 mb-4">
-            Currently active in 6 states with plans to expand to 15+ states by 2025
+            Currently active in 6 states with plans to expand to 15+ states by 2026
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto">
             <div className="bg-white p-4 rounded-lg text-center">

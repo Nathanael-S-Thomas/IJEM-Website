@@ -6,6 +6,7 @@ const Slideshow = ({
   showControls = true, 
   showIndicators = true,
   autoPlay = true,
+  fullScreen = false,
   className = ''
 }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -76,7 +77,7 @@ const Slideshow = ({
   };
 
   return (
-    <div className={`relative w-full h-96 md:h-[500px] bg-ijem-blue rounded-lg overflow-hidden ${className}`}>
+    <div className={`relative w-full ${fullScreen ? 'h-screen' : 'h-96 md:h-[500px]'} bg-ijem-blue rounded-lg overflow-hidden ${className}`}>
       {/* Main Slide */}
       <div className="relative w-full h-full">
         {slideshowImages[currentIndex].url ? (
